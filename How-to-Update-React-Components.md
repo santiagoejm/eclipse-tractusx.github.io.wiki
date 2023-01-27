@@ -41,7 +41,9 @@ For that reason if you want to make any change to the `Developer` page, be sure 
 
 ## How to Modify the Content?
 
-The content of each `React` component is fairly intuitive once you compare the code and what is been display in the UI, so we are confident that adding or removing text-based information in these components will not be too complicated. However there are some components that make use of some external design libraries that will require more knowledge of `React`, those are the `<CarouselComponent />` (developed with [Slick-Carousel](https://www.npmjs.com/package/react-slick)) and the `<FAQsComponent />` (developed with [MaterialUI Accordion](https://mui.com/material-ui/react-accordion/))
+The content of each `React` component is fairly intuitive once you compare the code and what is been display in the UI, so we are confident that adding or removing text-based information in these components will not be too complicated. 
+
+However there are some components that make use of some external design libraries that will require more knowledge of `React`, those are the `<CarouselComponent />` (developed with [Slick-Carousel](https://www.npmjs.com/package/react-slick)) and the `<FAQsComponent />` (developed with [MaterialUI Accordion](https://mui.com/material-ui/react-accordion/))
 
 
 
