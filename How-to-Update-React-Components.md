@@ -10,7 +10,7 @@ In our folder structure this page is developed in `./src/pages/index.js` as it i
 
 This `index.js` is defined as a `React` component which content is being imported from other `React` components located in the folder `./src/components`, those are:
 - ##### HomePageHeader `./src/components/HomePageHeader/index.js`
-  - ### NewsTicker `.src/components/Newsticker/index.js`
+  - ##### NewsTicker `.src/components/Newsticker/index.js`
 - ##### AboutUsCard `./src/components/AboutUsCard/index.js`
 - ##### CarouselComponent `./src/components/CarouselComponent/index.js`
 - ##### FAQsComponent `./src/components/FAQsComponent/index.js`
