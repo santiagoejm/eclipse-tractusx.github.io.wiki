@@ -1,6 +1,6 @@
-Some of our content has been developed by making use of `React` [documentation here](https://reactjs.org/docs/getting-started.html), as it is a big part of `Docusaurus`. In this `wiki` we want to give you instructions on how and where we use it. If you are not familiar with React, hopefully you'll feel more confident to make changes after going through this page.
+Some of our content was developed using `React` [documentation here](https://reactjs.org/docs/getting-started.html), as it is a big part of `Docusaurus`. In this `wiki`, we want to give you instructions on how and where we use it. If you are not familiar with React, hopefully you'll feel more confident to make changes after reading this page.
 
-## Where it has been used?
+## Where is React used?
 
 Following the default `docusaurus` structure, we have developed 3 of our main pages with `React`. They are:
 
