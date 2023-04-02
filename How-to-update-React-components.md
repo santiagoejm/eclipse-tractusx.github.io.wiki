@@ -4,7 +4,7 @@ Some of our content was developed using `React` [documentation here](https://rea
 
 Following the default `docusaurus` structure, we have developed 3 of our main pages with `React`. They are:
 
-- ### Home
+### Home
 
 In our folder structure, this page is developed in `./src/pages/index.js` as it is the entry point of our website. 
 
@@ -17,7 +17,7 @@ This `index.js` is defined as a `React` component. Its content is being imported
 
 If you want to make any change to the `Home` page, make sure you modify the right component of the ones named above.
 
-- ### AboutUs
+### AboutUs
 
 In our folder structure, this page is developed in `./src/pages/AboutUs/index.js` 
 
@@ -27,23 +27,36 @@ This `index.js` is defined as a `React` component. Its content is being imported
 
 If you want to make any change to the `AboutUs` page, make sure you modify the right component of the ones named above.
 
-- ### Developer
+### Developer
 
 In our folder structure, this page is developed in `./src/pages/Developer/index.js` 
 
 This `index.js` is defined as a `React` component. Its content is imported from other `React` components located in the folder `./src/components`. They are:
 - ##### DeveloperHeader `./src/components/DeveloperHeader/index.js`
 - ##### DeveloperContent `./src/components/DeveloperContent/index.js`
-- ##### KitsGallery `./src/components/KitsGallery/index.js`
+- ##### KitsGallery `./src/components/KitsGallery/index.js` (2 instances)
+- ##### KitsCard `./src/components/KitsCard/index.js`
 
 If you want to make any change to the `Developer` page, make sure you modify the right component of the ones named above.
+
+### Community
+
+In our folder structure, this page is developed in `./src/pages/community.mdx`
 
 
 ## How to modify the content?
 
-The content of each `React` component is fairly intuitive once you compare the code to what is displayed in the UI. Adding or removing text-based information in these components is not complicated. 
+The content of each `React` component is fairly intuitive once you compare the code to what is displayed in the UI. Adding or removing text-based information in these components is not complicated.
 
-However, there are some components that make use of some external design libraries that will require more knowledge of `React`. These are the `<CarouselComponent />` (developed with [Slick-Carousel](https://www.npmjs.com/package/react-slick)) and the `<FAQsComponent />` (developed with [MaterialUI Accordion](https://mui.com/material-ui/react-accordion/))
+**Note** in the `Home` page are 3 components which content (not behaviour) is defined in the `./utils` folder, so if your intention is to add/delete/modify their content but keeping their current behaviour, below you will find a list of these components and their respective `objects` in the `./utils` folder:
 
+- `NewsTicker` Component: content defined in the `./utils/newsTitles.js`
+- `CarouselComponent` Component: content defined in the `./utils/carouselKits.js`
+- `FAQsComponent` Component: content defined in the `./utils/faqsContent.js` 
+
+**Note** in the `Developer` page is 1 components (`KitsGallery` component is used 2 times) which content (not behaviour) is defined in the `./utils` folder, so if your intention is to add/delete/modify it's content but keeping it's current behaviour, below you will find a list of the component and it's respective `objects` in the `./utils` folder:
+
+- `KitsGallery` Component (**Our Kits** section): content defined in the `./utils/galleryKits.js`
+- `KitsGallery` Component (**Preview of Our Kits** section): content defined in the `./utils/previewKits.js`
 
 
