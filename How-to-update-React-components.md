@@ -41,22 +41,27 @@ If you want to make any change to the `Developer` page, make sure you modify the
 
 ### Community
 
-In our folder structure, this page is developed in `./src/pages/community.mdx`
-
+In our folder structure, this page is developed in `./src/pages/community.mdx`, it's content is defined in this file and the `products` section is imported from other `React` components located in the folder `./src/components`. They are:
+- ##### ProductOverview `./src/components/ProductOverview/index.js`
+  - ##### ProductOverviewCard `./src/components/ProductOverviewCard/index.js`
 
 ## How to modify the content?
 
 The content of each `React` component is fairly intuitive once you compare the code to what is displayed in the UI. Adding or removing text-based information in these components is not complicated.
 
-**Note** in the `Home` page are 3 components which content (not behaviour) is defined in the `./utils` folder, so if your intention is to add/delete/modify their content but keeping their current behaviour, below you will find a list of these components and their respective `objects` in the `./utils` folder:
+**Note** in the `Home` page are 3 components which content (not behaviour) is defined in the `./utils` folder, so if your intention is to add/delete/modify their content but keeping their current behaviour, below you will find a list of these components and their respective `array` in the `./utils` folder:
 
 - `NewsTicker` Component: content defined in the `./utils/newsTitles.js`
 - `CarouselComponent` Component: content defined in the `./utils/carouselKits.js`
 - `FAQsComponent` Component: content defined in the `./utils/faqsContent.js` 
 
-**Note** in the `Developer` page is 1 components (`KitsGallery` component is used 2 times) which content (not behaviour) is defined in the `./utils` folder, so if your intention is to add/delete/modify it's content but keeping it's current behaviour, below you will find a list of the component and it's respective `objects` in the `./utils` folder:
+**Note** in the `Developer` page is 1 component (`KitsGallery` component is used 2 times) which content (not behaviour) is defined in the `./utils` folder, so if your intention is to add/delete/modify it's content but keeping it's current behaviour, below you will find a list of the component and it's respective `array` in the `./utils` folder:
 
 - `KitsGallery` Component (**Our Kits** section): content defined in the `./utils/galleryKits.js`
 - `KitsGallery` Component (**Preview of Our Kits** section): content defined in the `./utils/previewKits.js`
+
+**Note** in the `Community` page is 1 component which content (not behaviour) is defined in the `./utils` folder, so if your intention is to add/delete/modify it's content but keeping it's current behaviour, below you will find a list of the component and it's respective `array` in the `./utils` folder:
+
+- `ProductOverview` Component: content defined in the `./utils/products.js`
 
 
