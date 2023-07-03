@@ -4,7 +4,7 @@ Some of our content was developed using `React` [documentation here](https://rea
 
 Following the default `docusaurus` structure, we have developed 3 of our main pages with `React`. They are:
 
-- ### Home
+- ### Home page
 
 In our folder structure, this page is developed in `./src/pages/index.js` as it is the entry point of our website. 
 
@@ -17,7 +17,7 @@ This `index.js` is defined as a `React` component. Its content is being imported
 
 If you want to make any change to the `Home` page, make sure you modify the right component of the ones named above.
 
-- ### AboutUs
+- ### AboutUs page
 
 In our folder structure, this page is developed in `./src/pages/AboutUs/index.js` 
 
@@ -27,7 +27,7 @@ This `index.js` is defined as a `React` component. Its content is being imported
 
 If you want to make any change to the `AboutUs` page, make sure you modify the right component of the ones named above.
 
-- ### Developer
+- ### Developer page
 
 In our folder structure, this page is developed in `./src/pages/Developer/index.js` 
 
