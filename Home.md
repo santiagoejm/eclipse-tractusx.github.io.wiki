@@ -1,9 +1,5 @@
 # Welcome to the eclipse-tractusx.github.io wiki!
 
-#### What is Eclipse Tractus-X?
-#### What problems does Eclipse Tractus-X solve?
-#### How does Catena Tractus-X accomplish its goals?
-
 ## A brief description of our Documentation Website [https://eclipse-tractusx.github.io/](https://eclipse-tractusx.github.io/)
 
 Our documentation website was developed with [Docusaurus 2.0](https://docusaurus.io/) for the simplicity and benefits it offers for maintenance, upgrades, and contributions that can be performed in a simple and intuitive manner.
