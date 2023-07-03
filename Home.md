@@ -24,11 +24,11 @@ In the [Plugins](#Plugins) section, we describe the plugins involved in the `.ya
 
 In the development of this project, we have used [MaterialUI](https://mui.com/) for the creation of the components detailed below: 
 
-- #### FAQs Component
+- #### FAQs and ProductAccordionCard Components
 
-The `<FAQsComponent />` makes use of a [Basic Accordion](https://mui.com/material-ui/react-accordion/#basic-accordion), to toggle the answers to the frequently asked questions that we receive about the use of this application.
+The `<FAQsComponent />` and <ProductAccordionCard /> make use of a [Basic Accordion](https://mui.com/material-ui/react-accordion/#basic-accordion), to toggle the answers to the frequently asked questions that we receive about the use of this application and the list of Products displayed in the `community` page.
 
-The components forming the FAQ are imported as follows: 
+The components forming the mentioned UI are imported as follows: 
 
     import Accordion from '@mui/material/Accordion';
     import AccordionSummary from '@mui/material/AccordionSummary';
@@ -39,7 +39,7 @@ The components forming the FAQ are imported as follows:
 
 - #### React-Slick Carousel
 
-Our `<CarouselComponent />` is developed with the help of `React-slick:"^0.29.0"` and its `Slick-Carousel:"^1.8.1"`. 
+Our `<NewsTickerComponent />` is developed with the help of `React-slick:"^0.29.0"` and its `Slick-Carousel:"^1.8.1"`. 
 
 For its installation and use, you can follow one of these links:
 
@@ -47,7 +47,7 @@ For its installation and use, you can follow one of these links:
 [GittHub](https://github.com/akiran/react-slick)
 [DOCS](https://react-slick.neostack.com/docs/get-started)
 
-In our project, we use the carousel component to display of all our KITS from the `homepage`.
+In our project, we use the `NewsTicker` component to display the main titles of news written in the `./blog` folder and displayed in the  `HomePageHeader` component.
 
 ### Plugins
 
