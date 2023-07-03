@@ -12,7 +12,7 @@ This `index.js` is defined as a `React` component. Its content is being imported
 - ##### HomePageHeader `./src/components/HomePageHeader/index.js`
   - ##### NewsTicker `.src/components/Newsticker/index.js`
 - ##### AboutUsCard `./src/components/AboutUsCard/index.js`
-- ##### CarouselComponent `./src/components/CarouselComponent/index.js`
+- ##### KitsGallery `./src/components/KitsGallery/index.js`
 - ##### FAQsComponent `./src/components/FAQsComponent/index.js`
 
 If you want to make any change to the `Home` page, make sure you modify the right component of the ones named above.
@@ -35,6 +35,7 @@ This `index.js` is defined as a `React` component. Its content is imported from 
 - ##### DeveloperHeader `./src/components/DeveloperHeader/index.js`
 - ##### DeveloperContent `./src/components/DeveloperContent/index.js`
 - ##### KitsGallery `./src/components/KitsGallery/index.js`
+- ##### KitsCard `./src/components/KitsCard/index.js`
 
 If you want to make any change to the `Developer` page, make sure you modify the right component of the ones named above.
 
@@ -43,5 +44,11 @@ If you want to make any change to the `Developer` page, make sure you modify the
 
 The content of each `React` component is fairly intuitive once you compare the code to what is displayed in the UI. Adding or removing text-based information in these components is not complicated. 
 
-However, there are some components that make use of some external design libraries that will require more knowledge of `React`. These are the `<CarouselComponent />` (developed with [Slick-Carousel](https://www.npmjs.com/package/react-slick)) and the `<FAQsComponent />` (developed with [MaterialUI Accordion](https://mui.com/material-ui/react-accordion/))
+However, there are some components that make use of some external design libraries that will require more knowledge of `React` when it comes to modify their behaviour. These are the `<NewsTicker />` (developed with [Slick-Carousel](https://www.npmjs.com/package/react-slick)) and the `<FAQsComponent />` (developed with [MaterialUI Accordion](https://mui.com/material-ui/react-accordion/))
+
+However, when it comes to update the content of some `components` that iterate over an specific and repetitive data, we have separated the `content definitions` into `.js` arrays that are placed in the `./utils` folder, with the goal of simplify their updates and maintainability. Those are:
+
+
+
+   
 
