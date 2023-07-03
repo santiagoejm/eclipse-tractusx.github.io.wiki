@@ -48,7 +48,7 @@ However, there are some components that make use of some external design librari
 
 However, when it comes to update the content of some `components` that iterate over an specific and repetitive data, we have separated the `content definitions` into `.js` arrays that are placed in the `./utils` folder, with the goal of simplify their updates and maintainability. Those are:
 
-
+#### `<NewsTicker />`
 
    
 
