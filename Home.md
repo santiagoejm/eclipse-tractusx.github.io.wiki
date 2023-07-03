@@ -88,7 +88,7 @@ For more information regarding the options of this plugin, check [here](https://
 
 - #### Docusaurus-OpenApi-Docs [GitHub Repo](https://github.com/PaloAltoNetworks/docusaurus-openapi-docs)
 
-Once we have the `yaml` file with the definitions of the methods, either obtained via the `Docusaurus-Plugin-Remote-Content` or because the file was defined locally in our project, we can generate documentation pages. To do this, we can take advantage of the `Docusaurus` features and the Docusaurus-OpenApi-Docs plugin. It generates `.mdx` files located in the `docs` folder, which will be parsed into our predefined UI.
+Once we have the `yaml` file with the definitions of the methods, either obtained via the `Docusaurus-Plugin-Remote-Content` or because the file was defined locally in our project, we can generate documentation pages. To do this, we can take advantage of the `Docusaurus` features and the Docusaurus-OpenApi-Docs plugin. It generates `.mdx` files located in the `docs-kits` folder, which will be parsed into our predefined UI. Checkout our [wiki page: Creating an open API Documentation](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Creating-an-open-API-documentation) for more specifics. 
 
 For example, out of the following `yaml` definition: 
 
