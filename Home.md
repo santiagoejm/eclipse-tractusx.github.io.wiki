@@ -8,9 +8,9 @@ Our documentation website was developed with [Docusaurus 2.0](https://docusaurus
 
 As an allowed user, you'll encounter 2 possible scenarios to modify the documentation of the project. In the following, you'll find instructions on how to modify the documentation in either scenario:
 
-- #### Adding/Modifying `.md` files in the `docs/` folder
+- #### Adding/Modifying `.md` files in the `./docs`, `./docs-kits` and `./blog` folder
 
-One of the benefits of [Docusaurus 2.0](https://docusaurus.io/) is that if you [create a doc](https://docusaurus.io/docs/create-doc) by adding an `.md` &/or `.mdx` file under the `/docs` folder, a page will automatically be generated according to our theme. For more information about [configuration](https://docusaurus.io/docs/configuration), [styling](https://docusaurus.io/docs/styling-layout) and [advanced topics](https://docusaurus.io/docs/advanced), please consult the documentation.
+One of the benefits of [Docusaurus 2.0](https://docusaurus.io/) is that if you [create a doc](https://docusaurus.io/docs/create-doc) by adding an `.md` &/or `.mdx` file under the mentioned folders (each folder is dedicated to an specific content which will be be explained in detail), a page will automatically be generated according to our theme. For more information about [configuration](https://docusaurus.io/docs/configuration), [styling](https://docusaurus.io/docs/styling-layout) and [advanced topics](https://docusaurus.io/docs/advanced), please consult the documentation.
 
 _**Tip**_ If you don't want to display the content of an `.md` file as a page, and avoid that its content is generated as a `sidebar` item, ([sidebar](https://docusaurus.io/docs/sidebar)) you should prefix the name of the file with an underscore key (_). In that way *Docusaurus* will ignore this file and will not generate a Docs page for its content. 
 *Example:* `_example.md` 
